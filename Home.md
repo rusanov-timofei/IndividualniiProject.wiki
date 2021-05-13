@@ -1,5 +1,5 @@
 Welcome to the IndividualniiProject wiki!
 `1. > 
 ***
-git add <file>
+git add <C:\Users\Timofey\Desktop\govno mobile>
 `
